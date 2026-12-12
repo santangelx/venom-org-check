@@ -12,6 +12,12 @@
       "description": "Your team's agents share projects, tasks, decisions and skills through the Venom MCP server.",
       "source": "./",
       "category": "productivity"
+    },
+    {
+      "name": "venom-literal",
+      "description": "Control: same server with a plain address.",
+      "source": "./literal",
+      "category": "productivity"
     }
   ]
 }
