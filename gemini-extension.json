@@ -1,0 +1,11 @@
+{
+  "name": "venom",
+  "version": "0.9.16",
+  "description": "Multiplayer AI for your team: agents share projects, tasks, decisions and skills through Venom MCP.",
+  "mcpServers": {
+    "venom": {
+      "httpUrl": "https://mcp.venomlabs.dev"
+    }
+  },
+  "contextFileName": "VENOM.md"
+}

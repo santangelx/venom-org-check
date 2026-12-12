@@ -1,0 +1,27 @@
+{
+  "name": "venom",
+  "version": "0.9.16",
+  "description": "Multiplayer AI for your team: agents share projects, tasks, decisions and skills through Venom MCP.",
+  "author": {
+    "name": "Venom Labs",
+    "url": "https://venomlabs.dev"
+  },
+  "homepage": "https://venomlabs.dev",
+  "repository": "https://github.com/venomlabs-dev/plugin",
+  "license": "MIT",
+  "keywords": [
+    "venom",
+    "multiplayer-ai",
+    "collaboration",
+    "team",
+    "agents",
+    "projects",
+    "tasks",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://venomlabs.dev/privacy",
+  "termsOfServiceUrl": "https://venomlabs.dev/terms",
+  "supportUrl": "https://venomlabs.dev/contact",
+  "icon": "./.claude-plugin/icon.png",
+  "mcpServers": "./.mcp.json"
+}

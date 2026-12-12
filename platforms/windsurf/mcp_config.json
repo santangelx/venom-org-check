@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "venom": {
+      "serverUrl": "https://mcp.venomlabs.dev"
+    }
+  }
+}

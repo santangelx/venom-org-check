@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "venom": {
+      "type": "remote",
+      "url": "https://mcp.venomlabs.dev"
+    }
+  },
+  "instructions": [
+    "VENOM.md"
+  ]
+}

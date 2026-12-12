@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "venom-org-check",
+  "description": "Temporary test of the venom plugin branch feat/org-address-env. Delete after testing.",
+  "owner": {
+    "name": "Venom Labs",
+    "url": "https://venomlabs.dev"
+  },
+  "plugins": [
+    {
+      "name": "venom",
+      "description": "Your team's agents share projects, tasks, decisions and skills through the Venom MCP server.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "venom",
+  "interface": {
+    "displayName": "Venom"
+  },
+  "plugins": [
+    {
+      "name": "venom",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "venom-full",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/venomlabs-dev/venom-full.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
